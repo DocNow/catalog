@@ -52,7 +52,7 @@ def page(title,body,prefix='',script=False):
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
-<title>{esc(title)} | DocNow Catalog</title><link rel="stylesheet" href="{prefix}assets/catalog.css"><link rel="alternate" type="application/rss+xml" title="DocNow Catalog" href="{prefix}feed.xml"></head>
+<title>{esc(title)} | DocNow Catalog</title><link rel="stylesheet" href="{prefix}assets/catalog.css"><link rel="alternate" type="application/rss+xml" title="DocNow Catalog" href="{prefix}feed.xml"><link rel="icon" type="image/png" href="/images/docnow.png"></head>
 <body><header><a class="logo" href="https://www.docnow.io/"><img src="{prefix}images/docnow.png" alt="Documenting the Now"></a><a class="catalog-logo" href="{prefix or './'}"><img src="{prefix}images/catalog.png" alt="Catalog"></a></header>
 <main>{body}</main><footer><a href="https://www.docnow.io/">Documenting the Now</a> · <a href="{prefix}feed.xml">RSS</a> · <a href="{prefix}data/datasets.json">Catalog metadata (JSON)</a></footer>{f'<script defer src="{prefix}assets/catalog.js"></script>' if script else ''}</body></html>'''
 def write(p,s):
