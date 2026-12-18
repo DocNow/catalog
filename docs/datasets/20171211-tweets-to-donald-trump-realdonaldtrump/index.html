@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Tweets to Donald Trump (@realDonaldTrump) | DocNow Catalog</title><link rel="stylesheet" href="../../assets/catalog.css"><link rel="alternate" type="application/rss+xml" title="DocNow Catalog" href="../../feed.xml"><link rel="icon" type="image/png" href="/images/docnow.png"></head>
+<body><header><a class="logo" href="https://www.docnow.io/"><img src="../../images/docnow.png" alt="Documenting the Now"></a><a class="catalog-logo" href="../../"><img src="../../images/catalog.png" alt="Catalog"></a></header>
+<main><p><a href="../../">← Back to catalog</a></p><h1>Tweets to Donald Trump (@realDonaldTrump)</h1><section class="detail"><dl><dt>Repository</dt><dd>Scholars Portal Dataverse</dd><dt>Repository URL</dt><dd><a href="http://dx.doi.org/10.5683/SP/8BAVQM">http://dx.doi.org/10.5683/SP/8BAVQM</a></dd><dt>Creator(s)</dt><dd><ul><li>Nick Ruest</li></ul></dd><dt>Subjects</dt><dd><ul><li>American Politics</li><li>Politics</li><li>Trump</li></ul></dd><dt>Dates</dt><dd>05/07/2017 – 06/21/2017; 06/23/2017 – 01/20/2021</dd><dt>Number of Tweets</dt><dd>362,464,578</dd><dt>Added</dt><dd>12/11/2017</dd><dt>Published</dt><dd>12/10/2017</dd></dl><article><h2>Description</h2><p>362,464,578 tweet ids for tweets directed at Donald Trump (@realDonaldTrump), collected with <a href="http://www.docnow.io/">Documenting the Now's</a> twarc. Tweets can be “<a href="https://medium.com/on-archivy/on-forgetting-e01a2b95272">rehydrated</a>” with Documenting the Now’s <a href="https://github.com/DocNow/twarc">twarc</a>, or <a href="https://github.com/DocNow/hydrator">Hydrator.</a></p>
+<p><code>twarc hydrate to_realdonaldtrump_20210120_ids.txt &gt; to_realdonaldtrump_20210120.jsonl</code>.</p>
+<p>Collection notes:</p>
+<ul>
+<li>Tweets from May 7, 2017 - October 16, 2018 of the dataset used a combination of the Filter (Streaming) API and Search API.</li>
+<li>The Filter API failed on June 21, 2017.</li>
+<li>From June 23, 2017 forward only the Search API was used to collect.</li>
+<li>Collection was done every 5 days on a cron job, and periodically deduplicated.</li>
+<li>There is a data gap from <code>Tue Jul 28 13:53:50 +0000 2020</code> through <code>Thu Aug 06 09:36:23 +0000 2020</code> due to a collection error.</li>
+</ul>
+<p>This dataset also includes a number of derivative csv files from the original <code>jsonl</code> collected. This includes:</p>
+<ul>
+<li>A user csv file created with <a href="https://stedolan.github.io/jq/">jq</a> (see below).</li>
+<li><a href="https://github.com/archivesunleashed/twut/blob/main/docs/usage.md#extract-user-information">twut userInfo</a></li>
+<li><a href="https://github.com/archivesunleashed/twut/blob/main/docs/usage.md#extract-tweet-language">twut language</a></li>
+<li><a href="https://github.com/archivesunleashed/twut/blob/main/docs/usage.md#extract-tweet-times">twut times</a></li>
+<li><a href="https://github.com/archivesunleashed/twut/blob/main/docs/usage.md#extract-tweet-sources">twut sources</a></li>
+<li><a href="https://github.com/archivesunleashed/twut/blob/main/docs/usage.md#extract-hashtags">twut hashtags</a></li>
+<li><a href="https://github.com/archivesunleashed/twut/blob/main/docs/usage.md#extract-urls">twut urls</a></li>
+<li><a href="https://github.com/archivesunleashed/twut/blob/main/docs/usage.md#extract-animated-gif-urls">twut animatedGifUrls</a></li>
+<li><a href="https://github.com/archivesunleashed/twut/blob/main/docs/usage.md#extract-image-urls">twut imageUrls</a></li>
+<li><a href="https://github.com/archivesunleashed/twut/blob/main/docs/usage.md#extract-media-urls">twut mediaUrls</a></li>
+<li><a href="https://github.com/archivesunleashed/twut/blob/main/docs/usage.md#extract-video-urls">twut videoUrls</a></li>
+</ul>
+<p>User csv:</p>
+<p><code>jq -r '[.id_str, .created_at, .user.screen_name, .retweeted_status != null] | @csv' to_realdonaldtrump_20190130.jsonl &gt; to_realdonaldtrump_20190130_users.jsonl</code></p>
+</article></section><p class="note">This historical record points to a dataset as originally cataloged. Availability and access conditions may have changed.</p></main><footer><a href="https://www.docnow.io/">Documenting the Now</a> · <a href="../../feed.xml">RSS</a> · <a href="../../data/datasets.json">Catalog metadata (JSON)</a></footer></body></html>
