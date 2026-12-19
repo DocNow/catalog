@@ -1,21 +1,27 @@
-**catalog** is a minimal registry of tweet identifier datasets. You can add a
-dataset of your own through the [interface](https://catalog.docnow.io/admin/), or by adding markdown file to the [src/datasets](https://github.com/DocNow/catalog/tree/master/src/datasets) directory here in this repository (if you want to do it the hard way).
+# DocNow Catalog
 
-You can read a blog post about the rationale for the Catalog, including what its purpose is, and why it is a static site here:
+The Documenting the Now Catalog is a historical registry
+of Twitter datasets, generally shared as Tweet IDs.
 
-https://news.docnow.io/introducing-the-catalog-v2-80557eeb8421
+The Catalog is no longer accepting new submissions.
 
-The DocNow catalog has been developed with generous support from the [Mellon Foundation].
+## Website
 
-## Develop
+https://catalog.docnow.io/
 
-**catalog** is a static site built with Gatsby and deployed with Netlify.
+The website is hosted on GitHub Pages and published from
+the docs/ directory of the master branch.
 
-```
-git clone https://github.com/docnow/catalog.git
-cd catalog
-npm install
-npm run start
-```
+## Maintenance
 
-[Mellon Foundation]: https://mellon.org/
+The original dataset metadata is preserved in src/datasets/.
+The published site uses static HTML, CSS and JavaScript.
+Gatsby, Node.js and Netlify are no longer required.
+
+See README-static-migration.md for regeneration instructions
+and details of the December 2026 migration.
+
+Catalog metadata is available under CC0.
+
+The Catalog was developed with generous support from the
+Mellon Foundation.
